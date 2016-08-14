@@ -1,3 +1,5 @@
+Color: 255,128,64 or #FF8040
+
 busyentry.png is at https://bitbucket.org/sbdesk/sbd/downloads
 
 github.com (busyentry/b*******y)
